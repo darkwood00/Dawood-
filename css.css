@@ -1,0 +1,31 @@
+*{
+    padding: 0;
+    margin: 0;
+    border: 0;
+}
+
+body{
+    width: 100%;
+    background-color: rosybrown;
+}
+h2{
+    font-family: fantasy;
+    font-style: italic;
+    letter-spacing: 1px;
+    color: green;
+    
+}
+.end{
+    width: 100%;
+    background-color: black;
+
+}
+.nav {
+display: flex;
+justify-content: space-around;
+margin: 20px;
+}
+span{
+    color: red;
+    letter-spacing: 2px;
+}
